@@ -1,6 +1,7 @@
 {
   "name": "psf-bch-api",
   "version": "7.0.0",
+  "private": true,
   "main": "psf-bch-api.js",
   "type": "module",
   "scripts": {
