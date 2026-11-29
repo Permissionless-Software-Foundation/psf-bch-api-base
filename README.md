@@ -5,6 +5,8 @@
 
 This project is a fork of `psf-bch-api` with one major change: paid access now uses the `x402` protocol on the Base ecosystem, with pricing in USDC, instead of `x402-bch` on BCH.
 
+> **Internal-only fork.** This package is marked `"private": true` and is not published to npm. Do not `npm publish` it; the `psf-bch-api` name belongs to the upstream package. Clone the repo and run `npm install` locally instead.
+
 The API surface remains focused on BCH infrastructure (BCH full node, Fulcrum, and SLP indexer), but monetization and payment verification are handled through x402-compatible middleware and facilitator endpoints.
 
 ## What Changed In This Fork
